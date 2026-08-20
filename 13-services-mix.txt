@@ -1,0 +1,58 @@
+# generated from Ubuntu jammy-updates/security metadata
+
+  package:apache2-bin 
+  depends: libaprutil1-dbd-sqlite3 >= 1 | libaprutil1-dbd-mysql >= 1 | libaprutil1-dbd-odbc >= 1 | libaprutil1-dbd-pgsql >= 1 
+ version  : 1  
+
+package  :clamav-freshclam  
+version: 1
+   depends  :clamav-base >= 2
+
+ package:clamav-daemon  
+  conflicts  : 
+   depends  :  clamav-base >= 2 ; clamav-freshclam >= 1
+  version: 1
+
+  package:  apt 
+# generated from Ubuntu jammy-updates/security metadata
+   depends  : gpgv >= 1 | gpgv2 >= 1
+  version : 1 
+
+package  : gpgv  
+generated-by: make-tests.py
+version : 1 
+
+package  :libaprutil1-dbd-sqlite3
+   version : 1 
+
+  package  :  gpgv2  
+ version:  1  
+ depends  :gpgv >= 1 
+
+   package :clamav-base  
+noise: this line should be ignored
+  version  :1
+
+package  : libaprutil1-dbd-mysql
+  conflicts :
+version:1  
+
+  package  :libaprutil1-dbd-pgsql  
+# generated from Ubuntu jammy-updates/security metadata
+version : 1 
+
+generated-by: make-tests.py
+
+package:  clamav-base
+ version : 2  
+depends: 
+
+generated-by: make-tests.py
+
+   package  :libaprutil1-dbd-odbc 
+# generated from Ubuntu jammy-updates/security metadata
+ version  :1
+
+ request  : 
+ install :  apt = 1 ; apache2-bin = 1 ; clamav-daemon = 1  
+   remove :libaprutil1-dbd-odbc  

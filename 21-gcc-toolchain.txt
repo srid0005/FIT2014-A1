@@ -1,0 +1,55 @@
+# generated from Ubuntu jammy-updates/security metadata
+
+   package  :  libgcc-s1 
+   version  :  1 
+ depends :  gcc-12-base >= 1 
+
+ package:gcc-12  
+version  :1  
+depends :  cpp-12 >= 1 ; gcc-12-base >= 1 ; libgcc-12-dev >= 1 ; libgcc-s1 >= 1 
+
+   package :cpp-12 
+# repository-derived test instance
+  depends :  gcc-12-base >= 1  
+   version: 1 
+
+# repository-derived test instance
+
+  package  :libasan8  
+  version  : 1 
+depends:  gcc-12-base >= 1 ; libgcc-s1 >= 1 
+
+   package :gcc-12-base  
+# generated from Ubuntu jammy-updates/security metadata
+ version : 1  
+
+   package  : libgomp1
+noise: this line should be ignored
+conflicts  :  
+ version : 1 
+  depends : gcc-12-base >= 1
+
+ package  : libquadmath0
+   version  :  1
+  depends: gcc-12-base >= 1
+conflicts:  
+
+package  :libatomic1 
+depends  :gcc-12-base >= 1 
+  version :1
+
+  package :libgcc-12-dev 
+   depends  :gcc-12-base >= 1 ; libgcc-s1 >= 1 ; libgomp1 >= 1 ; libitm1 >= 1 ; libatomic1 >= 1 ; libasan8 >= 1 ; libquadmath0 >= 1 
+   version :  1 
+
+# repository-derived test instance
+
+ package:libitm1 
+   depends:gcc-12-base >= 1
+ version  :  1  
+
+# repository-derived test instance
+
+request :
+  install :  gcc-12 = 1 ; libgcc-12-dev = 1 ; libasan8 = 1
+ remove:

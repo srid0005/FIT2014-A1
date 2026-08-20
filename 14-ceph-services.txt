@@ -1,0 +1,59 @@
+generated-by: make-tests.py
+
+package : gpgv  
+# generated from Ubuntu jammy-updates/security metadata
+  version :1  
+
+package :ceph-mon
+   depends  :  ceph-base = 1 
+version  : 1 
+
+  package:  ceph-base  
+version: 1 
+depends :  ceph-common = 1
+
+ package  :  ceph  
+# generated from Ubuntu jammy-updates/security metadata
+  depends  :  ceph-mon = 1 ; ceph-osd = 1  
+  version:1 
+
+  package  : gpgv2
+ version  :  1 
+conflicts:
+   depends:gpgv >= 1  
+
+   package:  ceph
+ version  : 2  
+   depends:ceph-mon >= 2 ; ceph-osd >= 2
+
+  package : ceph-common
+version :1 
+
+   package  : ceph-osd 
+   version  : 1
+ depends  : ceph-common = 1 ; ceph-base = 1 
+
+  package  :  ceph-base  
+  depends:  ceph-common >= 2
+ version:  2 
+
+package:  ceph-osd 
+ version : 2  
+depends : ceph-common >= 2 ; ceph-base >= 2  
+
+  package  :  ceph-common 
+ version:2  
+
+package :ceph-mon  
+ version: 2
+   depends:ceph-base >= 2  
+
+generated-by: make-tests.py
+
+   package :  apt  
+ version :1 
+ depends:gpgv >= 1 | gpgv2 >= 1  
+
+ request: 
+remove: 
+ install:ceph >= 1 ; apt = 1

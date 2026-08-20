@@ -1,0 +1,56 @@
+# generated from Ubuntu jammy-updates/security metadata
+
+package:  ceph-osd 
+# repository-derived test instance
+ depends  :ceph-common >= 2 ; ceph-base >= 2
+version  :2 
+
+ package  : ceph-mds
+generated-by: make-tests.py
+version  :  2
+   depends:  ceph-base >= 2
+ conflicts : 
+
+   package :  ceph-mds  
+generated-by: make-tests.py
+   version: 1
+   depends :ceph-base = 1  
+
+ package:  ceph-mon  
+noise: this line should be ignored
+  depends  : ceph-base = 1
+  version:1 
+
+generated-by: make-tests.py
+
+ package  : ceph-base
+ depends: ceph-common = 1
+ version : 1
+
+package :  ceph-common 
+noise: this line should be ignored
+  version: 2  
+ depends:  
+
+package :ceph-common  
+generated-by: make-tests.py
+ version  : 1  
+
+   package : ceph-base
+# generated from Ubuntu jammy-updates/security metadata
+ depends  : ceph-common >= 2  
+  version  :2  
+
+package:ceph-osd
+generated-by: make-tests.py
+ depends  :ceph-common = 1 ; ceph-base = 1
+   version:  1  
+
+  package :ceph-mon
+noise: this line should be ignored
+   depends  :ceph-base >= 2
+version: 2  
+
+ request : 
+  remove  :
+   install :ceph-mds = 1 ; ceph-mon = 1 ; ceph-osd = 1 

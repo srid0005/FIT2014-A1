@@ -1,0 +1,74 @@
+# generated from Ubuntu jammy-updates/security metadata
+
+ package  :ceph-mgr-modules-core 
+ conflicts:
+ version:  1
+
+ package : ceph
+version :2  
+ depends  :ceph-mgr >= 2 ; ceph-mon >= 2 ; ceph-osd >= 2 
+
+package  :ceph-mgr-modules-core  
+  depends  :
+  version  :  2
+
+ package  :ceph-base
+  version  :  2  
+  depends :  ceph-common >= 2 
+
+noise: this line should be ignored
+
+ package:  ceph 
+generated-by: make-tests.py
+depends: ceph-mgr = 1 ; ceph-mon = 1 ; ceph-osd = 1 
+ version:1 
+
+   package  :ceph-base 
+noise: this line should be ignored
+   version :  1 
+  depends  : ceph-common = 1 
+
+generated-by: make-tests.py
+
+   package  :ceph-common 
+# repository-derived test instance
+   version:  2 
+
+ package :ceph-mgr  
+   version :2
+ depends  : ceph-base >= 2 ; ceph-mgr-modules-core >= 2  
+
+generated-by: make-tests.py
+
+package :  ceph-mon 
+   version  : 1
+  depends  : ceph-base = 1
+
+package  : ceph-common  
+  depends:  
+version :  1 
+
+generated-by: make-tests.py
+
+ package:  ceph-osd
+depends  :  ceph-common = 1 ; ceph-base = 1
+  version  :  1  
+
+ package:ceph-mon
+  version : 2
+ depends:ceph-base >= 2
+
+   package  :  ceph-mgr  
+# repository-derived test instance
+ version  :1 
+depends : ceph-base = 1 ; ceph-mgr-modules-core = 1
+
+# generated from Ubuntu jammy-updates/security metadata
+
+ package  : ceph-osd 
+  depends:ceph-common >= 2 ; ceph-base >= 2  
+   version:  2
+
+request:
+  remove : 
+install: ceph = 2 ; ceph-base = 2 

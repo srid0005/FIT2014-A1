@@ -1,0 +1,22 @@
+noise: this line should be ignored
+
+  package : libaprutil1-dbd-sqlite3  
+version :1  
+
+  package  :libaprutil1-dbd-mysql  
+noise: this line should be ignored
+  version:1
+
+  package  : libaprutil1-dbd-pgsql
+version:1  
+
+   package :  apache2-bin
+ depends:libaprutil1-dbd-sqlite3 >= 1 | libaprutil1-dbd-mysql >= 1 | libaprutil1-dbd-odbc >= 1 | libaprutil1-dbd-pgsql >= 1  
+ version:  1  
+
+  package:  libaprutil1-dbd-odbc  
+ version :  1  
+
+  request : 
+   install  : apache2-bin = 1 ; libaprutil1-dbd-sqlite3 = 1 
+   remove :  libaprutil1-dbd-odbc

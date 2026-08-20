@@ -1,0 +1,64 @@
+generated-by: make-tests.py
+
+   package : gnome-shell  
+  depends  :  gnome-settings-daemon >= 1 ; gnome-shell-common = 1
+ version  :  1
+
+  package :  gnome-software  
+# generated from Ubuntu jammy-updates/security metadata
+  depends  :gnome-software-common >= 1
+   version:1 
+
+  package :gnome-control-center
+  depends :gnome-control-center-data >= 1 ; gnome-settings-daemon >= 1 
+  version  :1
+
+   package:  gnome-software-common  
+  version : 1  
+ depends: 
+
+  package :gnome-control-center-data  
+   version: 1
+
+# generated from Ubuntu jammy-updates/security metadata
+
+ package  :gnome-shell-common
+generated-by: make-tests.py
+   version : 2
+  depends  :
+
+   package:  gnome-control-center
+   version:2  
+ depends: gnome-control-center-data >= 1 ; gnome-settings-daemon >= 1
+
+   package: gnome-shell-common 
+  version  : 1  
+
+   package:gnome-settings-daemon-common
+   conflicts:
+  version:  1  
+
+ package  :  gnome-settings-daemon
+# repository-derived test instance
+  version:1 
+   depends: gnome-settings-daemon-common >= 1  
+
+package:  gnome-initial-setup
+  depends:gnome-settings-daemon >= 1 ; gnome-control-center-data >= 1 
+ version  :1
+
+ package: gnome-shell  
+# generated from Ubuntu jammy-updates/security metadata
+   depends  :  gnome-settings-daemon >= 1 ; gnome-shell-common >= 2
+   version :  2 
+
+  package :  gnome-keyring 
+version:  1 
+ conflicts : 
+
+ package:gnome-control-center-data  
+   version :2 
+
+  request:
+ remove :  
+ install : gnome-shell >= 2 ; gnome-control-center = 1 ; gnome-initial-setup = 1 

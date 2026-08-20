@@ -1,0 +1,65 @@
+generated-by: make-tests.py
+
+  package  :libpython3-dev
+noise: this line should be ignored
+  version  : 1  
+
+  package  : python3-dev  
+generated-by: make-tests.py
+   depends:  python3 = 1 ; libpython3-dev = 1 ; python3-distutils >= 1 
+ version: 1
+
+package : python3-apt  
+  version  : 1 
+   depends :  python3 >= 1 ; python-apt-common >= 1 
+
+  package :  python3-dev 
+  depends  : python3 >= 2 ; libpython3-dev >= 2 ; python3-distutils >= 1  
+  version  :  2 
+
+# generated from Ubuntu jammy-updates/security metadata
+
+  package :  python-apt-common 
+  version:1  
+
+ package:  python3-minimal
+ version: 2 
+
+ package: python3  
+# repository-derived test instance
+depends  : python3-minimal >= 2 ; libpython3-stdlib >= 2  
+ version  : 2  
+
+package  :  python3-distutils
+   depends:  python3 >= 1 ; python3-lib2to3 >= 1 
+version:1  
+
+ package:libpython3-dev 
+version  : 2
+
+ package : python3-minimal
+  version:1  
+
+package  : libpython3-stdlib  
+noise: this line should be ignored
+   version:  2
+
+  package  :python3
+generated-by: make-tests.py
+   version  :1 
+ depends :  python3-minimal = 1 ; libpython3-stdlib = 1 
+
+   package :python3-lib2to3  
+  depends  :  python3 >= 1 
+version: 1 
+
+generated-by: make-tests.py
+
+   package: libpython3-stdlib 
+   version:  1 
+
+noise: this line should be ignored
+
+request :  
+install  : python3 >= 2 ; python3-dev >= 2 ; python3-apt = 1  
+ remove :  

@@ -1,0 +1,25 @@
+noise: this line should be ignored
+
+package  :a  
+generated-by: make-tests.py
+ version  :  1  
+   depends:b = 1 ; c = 1  
+
+ package:  b 
+noise: this line should be ignored
+ version  :  1 
+
+noise: this line should be ignored
+
+ package: c  
+   version : 1
+
+package :d
+   conflicts  :b = 1
+version  :1
+
+# simple hand-written test
+
+request  :  
+   install:a = 1  
+   remove:

@@ -1,0 +1,26 @@
+generated-by: make-tests.py
+
+package: libx11-xcb-dev 
+depends: libx11-xcb1 >= 1 ; libx11-dev >= 1 
+  version: 1
+
+  package  :  libx11-dev  
+  version :1
+depends: libx11-6 >= 1  
+
+   package:libx11-xcb1
+version :1  
+   depends:libx11-6 >= 1  
+
+package :  libx11-6  
+noise: this line should be ignored
+   version : 1 
+depends:libx11-data >= 1  
+
+ package:libx11-data
+generated-by: make-tests.py
+  version  :1  
+
+ request:
+install:libx11-dev = 1 ; libx11-xcb-dev = 1 
+remove :  

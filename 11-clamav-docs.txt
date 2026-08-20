@@ -1,0 +1,35 @@
+noise: this line should be ignored
+
+package :  clamav-base  
+  version  :  1  
+
+  package  : clamav-docs 
+  depends :clamav-doc >= 1 
+   version :  2  
+
+  package  :clamav-doc 
+# generated from Ubuntu jammy-updates/security metadata
+ conflicts  : clamav-docs = 1  
+version  : 1 
+
+# generated from Ubuntu jammy-updates/security metadata
+
+   package:  clamav-docs 
+# repository-derived test instance
+  version  :1 
+ depends  : 
+
+   package  :  clamav-base  
+ version :2  
+
+  package  :  clamav-testfiles 
+noise: this line should be ignored
+  version: 2
+depends  :  
+
+package :clamav-testfiles  
+ version :1 
+
+  request  : 
+  remove  : clamav-testfiles  
+install  :  clamav-doc = 1 ; clamav-docs = 2

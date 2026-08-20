@@ -1,0 +1,31 @@
+generated-by: make-tests.py
+
+package :  clamav-base
+# repository-derived test instance
+  version:  1 
+
+generated-by: make-tests.py
+
+   package : clamav-base
+# repository-derived test instance
+ conflicts: 
+version :2 
+
+  package  : clamav-milter
+# repository-derived test instance
+ depends :  clamav-base >= 2 ; clamav-freshclam >= 1  
+  version:1
+
+# generated from Ubuntu jammy-updates/security metadata
+
+package: clamav-freshclam
+   depends:  clamav-base >= 2 
+ version :1 
+
+  package:  clamav-daemon  
+ version :  1
+depends  :  clamav-base >= 2 ; clamav-freshclam >= 1
+
+request : 
+  remove: 
+   install  :clamav-milter = 1 ; clamav-daemon = 1

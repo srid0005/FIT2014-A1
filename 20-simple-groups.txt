@@ -1,0 +1,26 @@
+# simple hand-written test
+
+  package:  p 
+  conflicts :
+   version:1  
+   depends: q = 1 ; r = 1 | s = 1  
+
+   package  :q  
+   version :1
+  conflicts:
+
+  package:  r 
+# simple hand-written test
+  version  :1  
+
+package:  s 
+version: 1 
+
+  package:t  
+generated-by: make-tests.py
+ version  : 1 
+  conflicts:  r = 1  
+
+   request  :  
+   remove :
+ install : p = 1 ; t = 1

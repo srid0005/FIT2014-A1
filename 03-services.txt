@@ -1,0 +1,115 @@
+generated-by: make-tests.py
+
+   package  : busybox
+   conflicts :  busybox-static >= 1 
+  version  : 1
+
+package  :clamav-testfiles  
+noise: this line should be ignored
+   version  :1  
+ depends:  
+
+  package  :  gpgv  
+ version :1 
+
+ package:clamav-daemon 
+generated-by: make-tests.py
+ conflicts:
+  version  :  1  
+  depends :  clamav-base >= 2 ; clamav-freshclam >= 1 
+
+package :  gpgv2 
+depends:gpgv >= 1
+   version  :  1 
+
+package : libaprutil1-dbd-pgsql  
+   depends  :
+version: 1
+
+ package :clamav-docs 
+noise: this line should be ignored
+  depends :  clamav-doc >= 1  
+version : 2 
+
+generated-by: make-tests.py
+
+package:  clamav-cvdupdate  
+  version : 1
+
+  package :clamav-docs 
+   depends  : 
+ version  : 1 
+
+package:busybox-syslogd 
+version :  1
+  depends: busybox >= 1 | busybox-static >= 1 
+
+   package  :apt 
+   depends  : gpgv >= 1 | gpgv2 >= 1 
+ version:1 
+
+   package: clamav-freshclam 
+generated-by: make-tests.py
+ depends:  clamav-base >= 2 
+   version  : 1 
+
+   package:clamav-base
+# repository-derived test instance
+version  :1
+
+package  : apache2-bin  
+# repository-derived test instance
+ conflicts :
+ version:1  
+  depends  : libaprutil1-dbd-sqlite3 >= 1 | libaprutil1-dbd-mysql >= 1 | libaprutil1-dbd-odbc >= 1 | libaprutil1-dbd-pgsql >= 1  
+
+noise: this line should be ignored
+
+ package  :busybox-static  
+conflicts  :busybox >= 1
+   version: 1 
+
+package :  clamav 
+# generated from Ubuntu jammy-updates/security metadata
+   depends :clamav-freshclam >= 1
+   version  :1  
+
+   package: libaprutil1-dbd-mysql
+   version:  1
+depends:
+
+# repository-derived test instance
+
+ package :  libaprutil1-dbd-odbc
+  version:1  
+depends : 
+
+ package  :clamav-milter  
+noise: this line should be ignored
+  version: 1
+ depends:clamav-base >= 2 ; clamav-freshclam >= 1 
+
+   package:  clamav-doc
+   conflicts :  clamav-docs = 1 
+   depends :  
+  version:1  
+
+noise: this line should be ignored
+
+  package  :clamav-base
+noise: this line should be ignored
+ version  : 2
+  depends :
+
+package  :  libaprutil1-dbd-sqlite3 
+version : 1 
+
+noise: this line should be ignored
+
+package:clamav-testfiles
+depends:
+  version  :  2  
+
+  request  :  
+  install: clamav-base >= 1 ; clamav-daemon = 1 ; apt = 1  
+ remove:  busybox-static 

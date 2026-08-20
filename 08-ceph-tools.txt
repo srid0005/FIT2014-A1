@@ -1,0 +1,49 @@
+noise: this line should be ignored
+
+ package:  cryptsetup 
+ version:1
+   depends  : cryptsetup-bin >= 1 
+
+package  :  ceph-base 
+   depends :  ceph-common = 1 ; cryptsetup-bin >= 1 | cryptsetup >= 1  
+   version : 1
+
+# generated from Ubuntu jammy-updates/security metadata
+
+package:  ceph-volume
+ version:  1
+   depends  :  cryptsetup-bin >= 1 
+
+ package  :ceph-common  
+# repository-derived test instance
+  version  :1
+
+ package : ceph-base 
+# generated from Ubuntu jammy-updates/security metadata
+ conflicts  :
+   depends:ceph-common >= 2 ; cryptsetup-bin >= 1 | cryptsetup >= 1  
+   version :2  
+
+   package : cephfs-mirror
+depends :ceph-common = 1
+ version :1 
+
+ package : cephfs-mirror
+ depends  :ceph-common >= 2 
+ version :  2
+
+   package: ceph-volume 
+# generated from Ubuntu jammy-updates/security metadata
+version :2 
+depends:cryptsetup-bin >= 1 
+
+  package :  ceph-common
+   version  :2 
+
+  package  :cryptsetup-bin  
+# repository-derived test instance
+   version  :  1 
+
+request:
+   remove : cryptsetup  
+  install  :  ceph-volume = 2 ; cephfs-mirror = 1

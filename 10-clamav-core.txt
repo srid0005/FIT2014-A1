@@ -1,0 +1,30 @@
+noise: this line should be ignored
+
+ package : clamav-base  
+ version  : 2  
+
+  package  :clamav-base
+noise: this line should be ignored
+  conflicts:
+  version  :1  
+  depends  :
+
+package  :  clamav-daemon
+ depends :clamav-base >= 2 ; clamav-freshclam >= 1 
+ version :1
+
+# generated from Ubuntu jammy-updates/security metadata
+
+ package  :clamav  
+# repository-derived test instance
+ version:  1  
+   depends  :clamav-freshclam >= 1  
+
+package: clamav-freshclam
+noise: this line should be ignored
+   depends  :  clamav-base >= 2 
+   version  :1 
+
+request  : 
+install  :  clamav-base >= 2 ; clamav-daemon = 1  
+remove :  

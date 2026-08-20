@@ -1,0 +1,36 @@
+noise: this line should be ignored
+
+   package :  emacs-el 
+   depends  :emacs-common >= 1 
+version : 1  
+
+package  :  emacs-bin-common
+noise: this line should be ignored
+  depends: emacs-common >= 1
+version:1  
+
+   package: emacs-gtk 
+version  :1
+  depends: emacs-bin-common >= 1 ; emacs-common >= 1
+ conflicts:  emacs-lucid >= 1 ; emacs-nox >= 1
+
+  package  :emacs-nox
+   depends: emacs-bin-common >= 1 ; emacs-common >= 1
+conflicts  :  emacs-gtk >= 1 ; emacs-lucid >= 1
+version:1 
+
+  package:  emacs-common  
+ version:1
+
+ package : emacs  
+   depends:  emacs-gtk >= 1 | emacs-lucid >= 1 | emacs-nox >= 1 
+ version :1 
+
+ package :emacs-lucid 
+  conflicts  :  emacs-gtk >= 1 ; emacs-nox >= 1  
+  version:1  
+  depends : emacs-bin-common >= 1 ; emacs-common >= 1 
+
+   request:
+remove:  emacs-lucid  
+   install  :emacs = 1 ; emacs-gtk = 1 ; emacs-common = 1
